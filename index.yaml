@@ -3,6 +3,27 @@ entries:
   docker-dind:
   - apiVersion: v2
     appVersion: 28.3.1
+    created: "2026-12-03T05:06:21.651851729Z"
+    description: Per-repository Windows Docker daemons behind a mutual-TLS endpoint
+    digest: 7fc5803965f6b885f7f1491e630f760a2e0a4ad6090490195eae8b7b9ec2db0f
+    home: https://github.com/matfax/github-runner
+    keywords:
+    - docker
+    - dind
+    - windows
+    - tls
+    maintainers:
+    - email: mat@fax.fyi
+      name: matfax
+    name: docker-dind
+    sources:
+    - https://github.com/matfax/github-runner/tree/main/docker-dind
+    type: application
+    urls:
+    - https://github.com/matfax/github-runner/releases/download/docker-dind-0.4.2-dev.302/docker-dind-0.4.2-dev.302.tgz
+    version: 0.4.2-dev.302
+  - apiVersion: v2
+    appVersion: 28.3.1
     created: "2026-12-02T05:06:56.849861796Z"
     description: Per-repository Windows Docker daemons behind a mutual-TLS endpoint
     digest: 7f850c5b0e4a75078e4ad654f30c150848829d9ec5e0a145c7e0e8737f9faf51
@@ -6388,4 +6409,4 @@ entries:
     urls:
     - https://github.com/matfax/github-runner/releases/download/runner-watcher-0.1.0/runner-watcher-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-02T05:06:57.016239386Z"
+generated: "2026-12-03T05:06:21.958927671Z"
