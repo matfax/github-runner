@@ -1,5 +1,5 @@
 # Watcher that polls GitHub for queued self-hosted jobs and launches runner Jobs in Kubernetes.
-FROM ubuntu:24.04@sha256:68ee22004a9109b44973313b02ff7b1de250f1de0f5ecb628d73f579aaff33ac
+FROM ubuntu:24.04@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09
 
 LABEL org.opencontainers.image.source="https://github.com/matfax/github-runner"
 LABEL org.opencontainers.image.vendor="matfax"
